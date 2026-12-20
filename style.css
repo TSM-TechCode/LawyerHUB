@@ -1,0 +1,13 @@
+body {
+	background-color: #fff;
+	color: #000;
+	font-family: "Segoe UI", sans-serif;
+}
+a {
+	text-decoration: none;
+	color: #525252;
+}
+.cards {
+	background-color: #fff;
+	box-shadow: 0 0 2px -4px 8px rgba(0, 0, 0, 0.4);
+}
