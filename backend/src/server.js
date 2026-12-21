@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import pg from 'pg';
+import pool from './database.js';
 import dotenv from 'dotenv/config';
 import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
